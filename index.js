@@ -4,7 +4,7 @@ const axios = require('axios');
 require('dotenv').config();
 
 const app = express();
-app.use(cors({ origin: ['https://localhost:3000', 'http://localhost:3000'] }));
+app.use(cors({ origin: ['https://localhost:3000', 'http://localhost:3000' , 'https://fb-insights-front.vercel.app'] }));
 app.use(express.json());
 
 app.get('/api/pages', async (req, res) => {
